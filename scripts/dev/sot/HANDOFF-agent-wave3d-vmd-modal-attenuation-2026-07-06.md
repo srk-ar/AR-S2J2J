@@ -37,17 +37,18 @@ Repository root:
 
 ## Mandatory Reading
 
-Read in order:
+Read in order. Retrieve historical files from AR-S2J2J with
+`git show 25abec4:<path>`.
 
-1. `dev/SoT/ACTIVE.md`
-2. `dev/plan/blast-report/active.md`
-3. `dev/research/blast-report/HANDOFF-blast-report-methodology-20260707.md`
+1. `25abec4:dev/SoT/ACTIVE.md`
+2. `25abec4:dev/plan/blast-report/active.md`
+3. `25abec4:dev/research/blast-report/HANDOFF-blast-report-methodology-20260707.md`
 4. `scripts/dev/sot/AUDIT-signal-processing-gmsp-2026-07-06.md`
-5. `dev/research/blast-report/tito-output-audit-2026-07-06.md`
-6. `dev/research/blast-report/sources/tito-compiled/md/T5.compile.research.md`
-7. `dev/research/blast-report/sources/tito-compiled/md/T6.compile.research.md`
-8. `dev/research/blast-report/sources/tito-compiled/md/T9.compile.research.md`
-9. `dev/research/blast-report/sources/tito-compiled/md/T10.compile.research.md`
+5. `25abec4:dev/research/blast-report/tito-output-audit-2026-07-06.md`
+6. `25abec4:dev/research/blast-report/sources/tito-compiled/md/T5.compile.research.md`
+7. `25abec4:dev/research/blast-report/sources/tito-compiled/md/T6.compile.research.md`
+8. `25abec4:dev/research/blast-report/sources/tito-compiled/md/T9.compile.research.md`
+9. `25abec4:dev/research/blast-report/sources/tito-compiled/md/T10.compile.research.md`
 10. `/Users/averrik/Cloud/github/garage/harness/HARNESS.md`
 11. `/Users/averrik/Cloud/github/garage/harness/RESEARCH-LEDGER-HARNESS.md`
 12. `/Users/averrik/Cloud/github/garage/style/technical-writing.md`
@@ -55,7 +56,7 @@ Read in order:
 TITO task examples are embedded later in this handoff. Do not depend on the
 original TITO task folder being present; the user may delete the original TITO
 workspace after the compiled research material has been preserved under
-`dev/research/blast-report/sources`.
+`25abec4:dev/research/blast-report/sources`.
 
 ## User-Provided Concept To Preserve
 
@@ -501,7 +502,7 @@ It must include:
 Second deliverable after user approval:
 
 ```text
-dev/research/blast-report/sections/S0X-wave3d-vmd-modal-attenuation-2026-07-06.md
+S0X-wave3d-vmd-modal-attenuation-2026-07-06.md
 ```
 
 This is a research ledger, not public prose. It should follow

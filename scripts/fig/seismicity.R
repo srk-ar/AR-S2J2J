@@ -3,9 +3,9 @@ library(glue)
 library(data.table)
 root <- here::here()
 
-if (file.exists(file.path(root, "mapper/byEvent/epicenters.csv"))) {
+if (file.exists(file.path(root, "data/mapper/byEvent/epicenters.csv"))) {
 
-  EVENTS <- data.table::fread(file.path(root, "mapper/byEvent/epicenters.csv"))
+  EVENTS <- data.table::fread(file.path(root, "data/mapper/byEvent/epicenters.csv"))
   EVENTS <- EVENTS[Repi <= 1000, .(
     Location = place,
     Mw = mag,

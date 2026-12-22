@@ -24,6 +24,10 @@ logs/
 # Local editor/agent metadata
 **/.obsidian/
 **/.claude/
+.claude/skills/
+.claude/agents-skills.json
+.agents/skills/
+.agents/agents-skills.json
 # Data
 data/legacy/
 data/trash/

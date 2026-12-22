@@ -13,5 +13,5 @@ LEGEND <- TEXT
 
 ```
 
-<iframe src="mapper/byEvent/index.html" width="100%" height="900px"></iframe>
+<iframe src="data/mapper/byEvent/index.html" width="100%" height="900px"></iframe>
 

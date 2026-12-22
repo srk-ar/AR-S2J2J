@@ -1,6 +1,5 @@
 # nolint start
-# Executive-summary bullet constructor per scenario (binding spec:
-# dev/SoT/HANDOFF-OQT-DSHA-DATA-20260714.md §7.3, MCETable era).
+# Executive-summary bullet constructor per scenario.
 TRT.text <- c(
   ASC = "shallow crustal source",
   SCC = "stable continental source",

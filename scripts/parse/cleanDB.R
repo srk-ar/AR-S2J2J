@@ -39,14 +39,15 @@ LIST <- lapply(COLS, function(.col) {
 })
 AUDIT <- rbindlist(LIST, use.names = TRUE)[order(Source, component, -filas)]
 setcolorder(AUDIT, c("Source", "component", "value", "filas", "LTV", "REP"))
-fwrite(AUDIT, here::here("dev", "research", "blast-report", "AUDIT-blastdb-clean-20260709.csv"))
+AuditPath <- "data/audit/blastdb-clean.csv"
+fwrite(AUDIT, file = here::here(AuditPath), eol = "\n")
 
 cat("== Resumen por fuente y regla ==\n")
 print(DB[, .(filas = .N, LTV = sum(rule.LTV),
              REP.alguna = sum(rule.REP.ppaL | rule.REP.ppaT | rule.REP.ppaV),
              ppa.afectada = sum(rule.LTV | rule.REP.ppaL | rule.REP.ppaT | rule.REP.ppaV)),
          by = Source])
-cat(sprintf("\naudit por valor: %d entradas -> dev/research/blast-report/AUDIT-blastdb-clean-20260709.csv\n", nrow(AUDIT)))
+cat("\naudit por valor: ", nrow(AUDIT), " entradas -> ", AuditPath, "\n", sep = "")
 
 if (APPLY) {
   BACKUP <- sub("[.]csv$", ".raw.csv", FILE)
@@ -56,6 +57,6 @@ if (APPLY) {
   fwrite(OUT, FILE)
   cat(sprintf("APLICADO: %s reescrito (backup en %s)\n", FILE, BACKUP))
 } else {
-  cat("DRY-RUN: no se escribio nada. Ejecutar con --apply para aplicar.\n")
+  cat("DRY-RUN: blastDB sin cambios. Ejecutar con --apply para aplicar.\n")
 }
 # nolint end

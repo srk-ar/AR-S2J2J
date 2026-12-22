@@ -10,7 +10,7 @@ LEGEND <- TEXT
 :::{.content-hidden when-format='docx'}
 :::{#fig-MAP}
 
-<iframe src="/mapper/byEvent/index.html" width="100%" height="700px"></iframe>
+<iframe src="/data/mapper/byEvent/index.html" width="100%" height="700px"></iframe>
 
 `r LEGEND`
 
